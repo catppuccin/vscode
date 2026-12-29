@@ -1,8 +1,13 @@
-import { ExtensionContext, Uri, window, workspace } from "vscode";
+import { ExtensionContext, Uri, commands, window, workspace } from "vscode";
+import { USE_SYSTEM_THEME_COMMAND, useSystemTheme } from "./systemTheme";
 import type { ThemePaths } from "./types";
 import * as utilities from "./utilities";
 
 export const activate = async (context: ExtensionContext) => {
+  context.subscriptions.push(
+    commands.registerCommand(USE_SYSTEM_THEME_COMMAND, useSystemTheme),
+  );
+
   const base = context.extensionUri;
   const paths: ThemePaths = {
     latte: Uri.joinPath(base, "themes", "latte.json"),
