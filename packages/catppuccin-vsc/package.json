@@ -52,6 +52,13 @@
         "path": "./themes/latte.json"
       }
     ],
+    "commands": [
+      {
+        "command": "catppuccin.useSystemTheme",
+        "title": "Use System Theme",
+        "category": "Catppuccin"
+      }
+    ],
     "configuration": {
       "title": "Catppuccin",
       "properties": {

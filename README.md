@@ -117,6 +117,23 @@ The following settings inside your `settings.json` are recommended for this plug
 }
 ```
 
+### Follow the system theme
+
+Run `Catppuccin: Use System Theme` from the Command Palette to switch between light and dark mode together with your operating system.
+Light mode uses Latte, and you can choose which flavor to use for dark mode.
+
+This is the same as adding these settings yourself:
+
+```jsonc
+{
+  "workbench.preferredLightColorTheme": "Catppuccin Latte",
+  "workbench.preferredDarkColorTheme": "Catppuccin Macchiato",
+  "window.autoDetectColorScheme": true,
+}
+```
+
+To go back to a single theme, set `window.autoDetectColorScheme` to `false`.
+
 ### Catppuccin settings
 
 Catppuccin for VSCode can be customized to your liking. If you like the Catppuccin colors but feel that they are a bit too bright for working at night, customization got you covered!
